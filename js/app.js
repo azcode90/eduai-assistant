@@ -1,36 +1,69 @@
 
-/* =================================
-   EDUAI ASSISTANT
-   Main JavaScript
-================================= */
+const navigationLinks = document.querySelectorAll(".nav-link");
+const featureCards = document.querySelectorAll(".feature-card");
+const pageTitle = document.querySelector(".topbar h3");
+const dashboardContent = document.querySelector(".dashboard-content");
 
-// Ambil elemen tombol
-const startButton = document.getElementById("startButton");
+const pageNames = {
+    dashboard: "Dashboard",
+    "lesson-planner": "AI Lesson Planner",
+    objectives: "Learning Objectives",
+    activities: "Learning Activities",
+    assessment: "Assessment Generator",
+    rubric: "Rubric Generator",
+    projects: "My Projects",
+    settings: "Settings"
+};
 
-// Fungsi ketika tombol Mulai diklik
-function startApplication() {
-    const welcomeSection = document.querySelector(".welcome");
+function showPage(page) {
+    if (!pageNames[page]) return;
 
-    welcomeSection.innerHTML = `
-        <h2>Selamat Datang!</h2>
-        <p>
-            EduAI Assistant sedang dipersiapkan.
-            Nantinya, aplikasi ini akan membantu guru
-            merancang pembelajaran dengan dukungan AI.
-        </p>
-        <p><strong>Coming Soon: AI Lesson Planner</strong></p>
-        <button id="backButton">Kembali</button>
-    `;
-
-    // Tambahkan fungsi tombol kembali
-    document.getElementById("backButton").addEventListener("click", () => {
-        location.reload();
+    navigationLinks.forEach(link => {
+        link.classList.toggle(
+            "active",
+            link.dataset.page === page
+        );
     });
+
+    pageTitle.textContent = pageNames[page];
+
+    if (page === "dashboard") {
+        location.reload();
+        return;
+    }
+
+    dashboardContent.innerHTML = `
+        <section class="welcome-banner">
+            <div>
+                <span class="eyebrow">EDUAI ASSISTANT</span>
+                <h1>${pageNames[page]}</h1>
+                <p>
+                    Fitur ini sedang dalam tahap pengembangan.
+                    Kami sedang menyiapkan pengalaman terbaik
+                    untuk membantu pekerjaan guru.
+                </p>
+            </div>
+        </section>
+    `;
 }
 
-// Jalankan fungsi ketika tombol diklik
-if (startButton) {
-    startButton.addEventListener("click", startApplication);
-}
+navigationLinks.forEach(link => {
+    link.addEventListener("click", event => {
+        event.preventDefault();
+        showPage(link.dataset.page);
+    });
+});
 
-console.log("EduAI Assistant berhasil dimuat.");
+featureCards.forEach(card => {
+    card.addEventListener("click", () => {
+        showPage(card.dataset.page);
+    });
+});
+
+document
+    .getElementById("createLessonButton")
+    .addEventListener("click", () => {
+        showPage("lesson-planner");
+    });
+
+console.log("EduAI Assistant Dashboard loaded.");
