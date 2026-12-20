@@ -5,193 +5,359 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>EduAI Assistant | Dashboard</title>
+    <meta name="description" content="EduAI Assistant - Intelligent teaching workspace for teachers.">
+
+    <title>EduAI Assistant | Teaching Workspace</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-<div class="app-container">
+<div class="app-shell">
 
     <!-- SIDEBAR -->
-    <aside class="sidebar">
+    <aside class="sidebar" id="sidebar">
 
-        <div class="brand">
-            <div class="brand-icon">E</div>
-            <div>
-                <h2>EduAI</h2>
-                <span>Assistant</span>
+        <a href="#" class="brand" data-page="dashboard">
+            <div class="brand-mark">E</div>
+            <div class="brand-name">
+                <strong>EduAI</strong>
+                <span>ASSISTANT</span>
             </div>
-        </div>
+        </a>
 
-        <div class="menu-label">MENU UTAMA</div>
+        <div class="workspace-label">WORKSPACE</div>
 
-        <nav class="navigation">
+        <nav class="nav-menu">
+
             <a href="#" class="nav-link active" data-page="dashboard">
-                <span>▦</span> Dashboard
+                <span class="nav-icon">⌂</span>
+                <span>Overview</span>
             </a>
 
             <a href="#" class="nav-link" data-page="lesson-planner">
-                <span>✎</span> AI Lesson Planner
+                <span class="nav-icon">✎</span>
+                <span>AI Lesson Planner</span>
+                <span class="nav-tag">AI</span>
             </a>
 
             <a href="#" class="nav-link" data-page="objectives">
-                <span>◎</span> Learning Objectives
+                <span class="nav-icon">◎</span>
+                <span>Learning Objectives</span>
             </a>
 
             <a href="#" class="nav-link" data-page="activities">
-                <span>▤</span> Learning Activities
+                <span class="nav-icon">▤</span>
+                <span>Learning Activities</span>
             </a>
 
             <a href="#" class="nav-link" data-page="assessment">
-                <span>☑</span> Assessment Generator
+                <span class="nav-icon">☑</span>
+                <span>Assessment Generator</span>
             </a>
 
             <a href="#" class="nav-link" data-page="rubric">
-                <span>▧</span> Rubric Generator
+                <span class="nav-icon">▧</span>
+                <span>Rubric Generator</span>
             </a>
+
         </nav>
 
-        <div class="menu-label">LAINNYA</div>
+        <div class="workspace-label secondary-label">MANAGEMENT</div>
 
-        <nav class="navigation">
+        <nav class="nav-menu">
+
             <a href="#" class="nav-link" data-page="projects">
-                <span>▣</span> My Projects
+                <span class="nav-icon">▣</span>
+                <span>My Projects</span>
             </a>
 
             <a href="#" class="nav-link" data-page="settings">
-                <span>⚙</span> Settings
+                <span class="nav-icon">⚙</span>
+                <span>Settings</span>
             </a>
+
         </nav>
 
-        <div class="sidebar-footer">
-            <p>EduAI Assistant</p>
-            <span>Learning by Building</span>
+        <div class="sidebar-bottom">
+            <div class="upgrade-card">
+                <div class="upgrade-icon">✦</div>
+                <strong>Teach smarter with AI</strong>
+                <p>Your intelligent teaching partner.</p>
+                <span>Explore EduAI →</span>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-avatar">T</div>
+                <div class="profile-info">
+                    <strong>Teacher</strong>
+                    <span>Educator Workspace</span>
+                </div>
+                <span class="profile-menu">•••</span>
+            </div>
         </div>
 
     </aside>
 
 
-    <!-- MAIN CONTENT -->
-    <main class="main-content">
+    <!-- MAIN AREA -->
+    <main class="main-area">
 
         <header class="topbar">
-            <div>
-                <h3>Dashboard</h3>
-                <p>AI-powered teaching assistant</p>
+
+            <div class="topbar-left">
+                <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">
+                    ☰
+                </button>
+
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span class="breadcrumb-separator">/</span>
+                    <strong id="pageTitle">Overview</strong>
+                </div>
             </div>
 
-            <div class="user-profile">
-                <div class="avatar">T</div>
-                <span>Teacher</span>
+            <div class="topbar-right">
+
+                <div class="status-indicator">
+                    <span></span>
+                    Workspace ready
+                </div>
+
+                <button class="notification-button" aria-label="Notifications">
+                    ♧
+                </button>
+
+                <div class="topbar-avatar">T</div>
+
             </div>
+
         </header>
 
 
-        <section class="dashboard-content">
+        <!-- PAGE CONTENT -->
+        <div class="page-container" id="pageContent">
 
-            <!-- WELCOME -->
-            <div class="welcome-banner">
-                <div>
-                    <span class="eyebrow">YOUR DIGITAL TEACHING PARTNER</span>
+            <section class="welcome-section">
 
-                    <h1>Welcome to EduAI Assistant</h1>
+                <div class="welcome-copy">
+
+                    <div class="welcome-label">
+                        <span class="sparkle">✦</span>
+                        YOUR INTELLIGENT TEACHING WORKSPACE
+                    </div>
+
+                    <h1>
+                        Make teaching<br>
+                        <span>more meaningful.</span>
+                    </h1>
 
                     <p>
-                        Rancang pembelajaran, kembangkan asesmen,
-                        dan ciptakan pengalaman belajar yang bermakna
-                        dengan dukungan teknologi AI.
+                        Plan better lessons, create engaging learning
+                        experiences, and simplify your teaching workflow
+                        with intelligent educational tools.
                     </p>
 
-                    <button id="createLessonButton">
-                        + Create New Lesson
+                    <button class="primary-button" id="createLessonButton">
+                        <span>+</span>
+                        Create a lesson
+                        <span class="button-arrow">→</span>
+                    </button>
+
+                </div>
+
+                <div class="welcome-art" aria-hidden="true">
+
+                    <div class="art-orbit orbit-one"></div>
+                    <div class="art-orbit orbit-two"></div>
+
+                    <div class="art-center">
+                        <span>AI</span>
+                    </div>
+
+                    <div class="floating-card card-one">
+                        <span class="floating-icon blue-icon">✎</span>
+                        <span>Lesson Planning</span>
+                    </div>
+
+                    <div class="floating-card card-two">
+                        <span class="floating-icon purple-icon">✦</span>
+                        <span>Smart Learning</span>
+                    </div>
+
+                    <div class="floating-card card-three">
+                        <span class="floating-icon green-icon">✓</span>
+                        <span>Assessment</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUICK STATS -->
+            <section class="stats-grid">
+
+                <article class="stat-card">
+                    <div class="stat-icon stat-blue">▤</div>
+                    <div class="stat-info">
+                        <span>Teaching Tools</span>
+                        <strong>06</strong>
+                    </div>
+                    <span class="stat-note">Available tools</span>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon stat-purple">✦</div>
+                    <div class="stat-info">
+                        <span>AI Workspace</span>
+                        <strong>01</strong>
+                    </div>
+                    <span class="stat-note">Core workspace</span>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon stat-green">▣</div>
+                    <div class="stat-info">
+                        <span>My Projects</span>
+                        <strong>00</strong>
+                    </div>
+                    <span class="stat-note">Projects created</span>
+                </article>
+
+            </section>
+
+
+            <!-- TOOLS -->
+            <section class="tools-section">
+
+                <div class="section-header">
+                    <div>
+                        <span class="section-eyebrow">YOUR TOOLKIT</span>
+                        <h2>Explore teaching tools</h2>
+                        <p>Everything you need to design better learning experiences.</p>
+                    </div>
+
+                    <button class="text-button" id="viewAllButton">
+                        View all tools →
                     </button>
                 </div>
 
-                <div class="welcome-visual">
-                    <div class="visual-circle">AI</div>
+
+                <div class="tools-grid">
+
+                    <article class="tool-card" data-page="lesson-planner">
+                        <div class="tool-card-top">
+                            <div class="tool-icon tool-blue">✎</div>
+                            <span class="tool-status">CORE TOOL</span>
+                        </div>
+                        <h3>AI Lesson Planner</h3>
+                        <p>
+                            Design structured lesson plans
+                            aligned with learning objectives.
+                        </p>
+                        <div class="tool-footer">
+                            <span>Plan your lesson</span>
+                            <span>→</span>
+                        </div>
+                    </article>
+
+
+                    <article class="tool-card" data-page="objectives">
+                        <div class="tool-card-top">
+                            <div class="tool-icon tool-purple">◎</div>
+                        </div>
+                        <h3>Learning Objectives</h3>
+                        <p>
+                            Develop clear and measurable
+                            learning objectives.
+                        </p>
+                        <div class="tool-footer">
+                            <span>Build objectives</span>
+                            <span>→</span>
+                        </div>
+                    </article>
+
+
+                    <article class="tool-card" data-page="activities">
+                        <div class="tool-card-top">
+                            <div class="tool-icon tool-orange">▤</div>
+                        </div>
+                        <h3>Learning Activities</h3>
+                        <p>
+                            Create active, creative, and
+                            contextual learning activities.
+                        </p>
+                        <div class="tool-footer">
+                            <span>Design activities</span>
+                            <span>→</span>
+                        </div>
+                    </article>
+
+
+                    <article class="tool-card" data-page="assessment">
+                        <div class="tool-card-top">
+                            <div class="tool-icon tool-green">☑</div>
+                        </div>
+                        <h3>Assessment Generator</h3>
+                        <p>
+                            Generate formative and summative
+                            assessment instruments.
+                        </p>
+                        <div class="tool-footer">
+                            <span>Create assessment</span>
+                            <span>→</span>
+                        </div>
+                    </article>
+
+
+                    <article class="tool-card" data-page="rubric">
+                        <div class="tool-card-top">
+                            <div class="tool-icon tool-pink">▧</div>
+                        </div>
+                        <h3>Rubric Generator</h3>
+                        <p>
+                            Build clear assessment rubrics
+                            with measurable criteria.
+                        </p>
+                        <div class="tool-footer">
+                            <span>Build rubric</span>
+                            <span>→</span>
+                        </div>
+                    </article>
+
+
+                    <article class="tool-card" data-page="projects">
+                        <div class="tool-card-top">
+                            <div class="tool-icon tool-dark">▣</div>
+                        </div>
+                        <h3>My Projects</h3>
+                        <p>
+                            Organize and access your
+                            teaching projects.
+                        </p>
+                        <div class="tool-footer">
+                            <span>Manage projects</span>
+                            <span>→</span>
+                        </div>
+                    </article>
+
                 </div>
-            </div>
+
+            </section>
 
 
-            <!-- FEATURE CARDS -->
-            <div class="section-heading">
-                <div>
-                    <h2>Teaching Tools</h2>
-                    <p>Tools untuk mendukung pekerjaan guru.</p>
-                </div>
-            </div>
-
-            <div class="feature-grid">
-
-                <article class="feature-card" data-page="lesson-planner">
-                    <div class="feature-icon blue">✎</div>
-                    <h3>AI Lesson Planner</h3>
-                    <p>
-                        Bantu guru menyusun perencanaan
-                        pembelajaran secara sistematis.
-                    </p>
-                    <span class="feature-link">Explore tool →</span>
-                </article>
-
-                <article class="feature-card" data-page="objectives">
-                    <div class="feature-icon purple">◎</div>
-                    <h3>Learning Objectives</h3>
-                    <p>
-                        Kembangkan tujuan pembelajaran
-                        berdasarkan kebutuhan murid.
-                    </p>
-                    <span class="feature-link">Explore tool →</span>
-                </article>
-
-                <article class="feature-card" data-page="activities">
-                    <div class="feature-icon orange">▤</div>
-                    <h3>Learning Activities</h3>
-                    <p>
-                        Rancang aktivitas belajar yang
-                        aktif, kreatif, dan kontekstual.
-                    </p>
-                    <span class="feature-link">Explore tool →</span>
-                </article>
-
-                <article class="feature-card" data-page="assessment">
-                    <div class="feature-icon green">☑</div>
-                    <h3>Assessment Generator</h3>
-                    <p>
-                        Kembangkan instrumen asesmen
-                        formatif dan sumatif.
-                    </p>
-                    <span class="feature-link">Explore tool →</span>
-                </article>
-
-                <article class="feature-card" data-page="rubric">
-                    <div class="feature-icon pink">▧</div>
-                    <h3>Rubric Generator</h3>
-                    <p>
-                        Susun rubrik penilaian dengan
-                        kriteria dan indikator terukur.
-                    </p>
-                    <span class="feature-link">Explore tool →</span>
-                </article>
-
-                <article class="feature-card" data-page="projects">
-                    <div class="feature-icon dark">▣</div>
-                    <h3>My Projects</h3>
-                    <p>
-                        Kelola dan akses proyek
-                        pembelajaran yang telah dibuat.
-                    </p>
-                    <span class="feature-link">Explore tool →</span>
-                </article>
-
-            </div>
-
-            <footer class="dashboard-footer">
-                EduAI Assistant © 2026 | Built for Teachers
+            <footer class="page-footer">
+                <span>© 2026 EduAI Assistant</span>
+                <span>Built for teachers, designed for learning.</span>
             </footer>
 
-        </section>
+        </div>
 
     </main>
 
